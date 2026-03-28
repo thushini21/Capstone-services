@@ -1,0 +1,9 @@
+[submodule "Capstone-student-service"]
+	path = Capstone-student-service
+	url = https://github.com/thushini21/Capstone-student-service.git
+[submodule "Capstone-program-service"]
+	path = Capstone-program-service
+	url = https://github.com/thushini21/Capstone-program-service.git
+[submodule "Capstone-enrollment-service"]
+	path = Capstone-enrollment-service
+	url = https://github.com/thushini21/Capstone-enrollment-service.git
